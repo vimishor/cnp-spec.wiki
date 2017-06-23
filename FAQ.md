@@ -1,0 +1,5 @@
+#### The specification mentions that _S component_ can have a value in the range of 1 - 8. 9 is missing!
+
+No, its not missing. The number that starts with a 9 (nine) it is a [Tax Identification Number](https://ec.europa.eu/taxation_customs/business/tax-cooperation-control/administrative-cooperation/tax-identification-numbers-tin_en) (_en: TIN ; ro: NIF_), not a C.N.P.
+
+The confusion comes from the fact that both C.N.P. and NIF have a length of 13 (thirteen) characters, but all [NIF's start with a 9 (nine)](https://ec.europa.eu/taxation_customs/tin/pdf/en/TIN_-_country_sheet_RO_en.pdf).
