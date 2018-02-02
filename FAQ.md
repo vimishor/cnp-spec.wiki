@@ -10,4 +10,4 @@ The confusion comes from the fact that both C.N.P. and NIF have a length of 13 (
 
 #### * How can I cite this specification ?
 
-You can cite _Personal Identification Number (C.N.P.) Specification_ by using the DOI [10.5281/zenodo.1164409](https://doi.org/10.5281/zenodo.1164409) which will resolve to the latest version. You can find a separate DOI representing each release in the [releases](https://github.com/vimishor/cnp-spec/releases) page.
+You can cite _[Personal Identification Number (C.N.P.) Specification](https://github.com/vimishor/cnp-spec)_ by using the DOI [10.5281/zenodo.1164409](https://doi.org/10.5281/zenodo.1164409) which will resolve to the latest version of this specification. You can also find a separate DOI representing each release in the [releases](https://github.com/vimishor/cnp-spec/releases) page.
