@@ -1,6 +1,6 @@
 #### * How are codes for counties allocated?
 
-CJ component is using the counties codes as specified in [SIRUTA](http://data.gov.ro/en/dataset/siruta/resource/a44d555c-cbb8-443b-b721-54584c087f94) nomenclature, issued and maintained by [National Institute of Statistics](http://www.insse.ro/cms/en).
+JJ component is using the counties codes as specified in [SIRUTA](http://data.gov.ro/en/dataset/siruta/resource/a44d555c-cbb8-443b-b721-54584c087f94) nomenclature, issued and maintained by [National Institute of Statistics](http://www.insse.ro/cms/en).
 
 #### * The specification mentions that _S component_ can have a value in the range of 1 - 8. 9 is missing!
 
